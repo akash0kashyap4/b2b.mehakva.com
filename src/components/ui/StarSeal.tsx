@@ -121,7 +121,7 @@ export function StarSeal({
           fontFamily="var(--font-display), Georgia, serif"
         >
           <textPath href="#sealOuterManifesto" startOffset="0%">
-            {`${cleanManifesto}   ✦   ${cleanManifesto}`}
+            {`${cleanManifesto}   ✦   ${cleanManifesto.split("•")[0].trim()}`}
           </textPath>
         </text>
       </g>
