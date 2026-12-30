@@ -31,7 +31,6 @@ interface ProductShowcaseProps {
     storyProgress: number;
     tunnelProgress: number;
     compositionProgress: number;
-    ambientSpray: boolean;
   }>;
 }
 
@@ -44,6 +43,15 @@ export function ProductShowcase({
   const toggleSampleItem = useShowcaseStore((s) => s.toggleSampleItem);
   const openQuote = useShowcaseStore((s) => s.openQuote);
   const setCursorLabel = useShowcaseStore((s) => s.setCursorLabel);
+  const setAmbientSpray = useShowcaseStore((s) => s.setAmbientSpray);
+  const sprayTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (sprayTimerRef.current) clearTimeout(sprayTimerRef.current);
+      setAmbientSpray(false);
+    };
+  }, [setAmbientSpray]);
 
   const isInSampleList = sampleList.includes(product.slug);
 
@@ -101,6 +109,10 @@ export function ProductShowcase({
   // Scroll tracking driving 3D persistent bottle + DOM reveals
   useEffect(() => {
     let lastY = window.scrollY;
+    let prevStory = -1;
+    let prevTunnel = -1;
+    let prevComp = -1;
+    let prevSkew = 0;
     let raf = 0;
 
     const sectionProgress = (el: HTMLElement | null) => {
@@ -121,7 +133,14 @@ export function ProductShowcase({
       const y = window.scrollY;
       const vel = Math.max(-24, Math.min(24, y - lastY));
       lastY = y;
-      setMarqueeSkew((prev) => prev + (-vel * 0.32 - prev) * 0.14);
+
+      // Only trigger React re-renders when values visibly change (avoids 60fps idle renders)
+      const nextSkew = prevSkew + (-vel * 0.32 - prevSkew) * 0.14;
+      const clampedSkew = Math.abs(nextSkew) < 0.01 && vel === 0 ? 0 : nextSkew;
+      if (Math.abs(clampedSkew - prevSkew) > 0.005) {
+        prevSkew = clampedSkew;
+        setMarqueeSkew(clampedSkew);
+      }
 
       const h = sectionProgress(heroRef.current);
       const s = sectionProgress(storyRef.current);
@@ -131,9 +150,18 @@ export function ProductShowcase({
       const sp = sectionProgress(spacesRef.current);
       const f = sectionProgress(footerRef.current);
 
-      setStoryProg(s.progress);
-      setTunnelProg(t.progress);
-      setCompProg(c.progress);
+      if (Math.abs(s.progress - prevStory) > 0.001) {
+        prevStory = s.progress;
+        setStoryProg(s.progress);
+      }
+      if (Math.abs(t.progress - prevTunnel) > 0.001) {
+        prevTunnel = t.progress;
+        setTunnelProg(t.progress);
+      }
+      if (Math.abs(c.progress - prevComp) > 0.001) {
+        prevComp = c.progress;
+        setCompProg(c.progress);
+      }
 
       // Pick dominant active section for the single persistent 3D bottle
       const candidates: Array<{
@@ -534,10 +562,9 @@ export function ProductShowcase({
             ))}
             <button
               onClick={() => {
-                scrollStateRef.current.ambientSpray = true;
-                setTimeout(() => {
-                  scrollStateRef.current.ambientSpray = false;
-                }, 900);
+                if (sprayTimerRef.current) clearTimeout(sprayTimerRef.current);
+                setAmbientSpray(true);
+                sprayTimerRef.current = setTimeout(() => setAmbientSpray(false), 900);
               }}
               className="mt-2 inline-flex items-center gap-2 rounded-full border px-4 py-2 text-[10px] font-bold uppercase tracking-[0.18em] transition hover:bg-[#26150e] hover:text-[#faf5f0] cursor-pointer"
               style={{ borderColor: `${product.mood.ink}35` }}

@@ -38,8 +38,7 @@ export interface AirFreshenerProduct {
   volume: string;
   format: string;
   propellant: string;
-  image: string; // primary transparent/cutout or studio image
-  galleryImages: string[];
+  image: string; // primary studio image
   notes: NotePyramid;
   mood: ProductMood;
   idealSpaces: string[];
@@ -48,7 +47,6 @@ export interface AirFreshenerProduct {
     moq: string;
     cartonSize: string;
     shelfLife: string;
-    coverage: string;
     privateLabel: string;
     leadTime: string;
   };
@@ -150,7 +148,6 @@ export const PRODUCTS: AirFreshenerProduct[] = [
     format: "Trigger Mist Spray",
     propellant: "Aerosol-Free Pump",
     image: "/images/brew.png",
-    galleryImages: ["/images/brew.png", "/images/combo4.png"],
     notes: {
       top: ["Roasted Coffee", "Bitter Cocoa", "Warm Spice"],
       heart: ["Smooth Caramel", "Toasted Almond", "Cream Accord"],
@@ -176,7 +173,6 @@ export const PRODUCTS: AirFreshenerProduct[] = [
       moq: "50 units / variant (sample ok)",
       cartonSize: "24 × 300ML master carton",
       shelfLife: "24 months (sealed)",
-      coverage: "Fine mist · up to ~250 sq ft",
       privateLabel: "Custom label MOQ on request",
       leadTime: "3–7 business days dispatch",
     },
@@ -225,7 +221,6 @@ export const PRODUCTS: AirFreshenerProduct[] = [
     format: "Trigger Mist Spray",
     propellant: "Aerosol-Free Pump",
     image: "/images/vanilla.png",
-    galleryImages: ["/images/vanilla.png", "/images/combo4.png"],
     notes: {
       top: ["Sweet Vanilla Cream", "Soft Coconut Mist", "Warm Sugar"],
       heart: ["Warm Caramel", "Soft Floral Accord", "Madagascan Bean"],
@@ -251,7 +246,6 @@ export const PRODUCTS: AirFreshenerProduct[] = [
       moq: "50 units / variant (sample ok)",
       cartonSize: "24 × 300ML master carton",
       shelfLife: "24 months (sealed)",
-      coverage: "Fine mist · up to ~250 sq ft",
       privateLabel: "Custom label MOQ on request",
       leadTime: "3–7 business days dispatch",
     },
@@ -301,7 +295,6 @@ export const PRODUCTS: AirFreshenerProduct[] = [
     format: "Trigger Mist Spray",
     propellant: "Aerosol-Free Pump",
     image: "/images/aqua.png",
-    galleryImages: ["/images/aqua.png", "/images/combo4.png"],
     notes: {
       top: ["Fresh Marine Breeze", "Water Accord", "Cool Citrus Mist"],
       heart: ["White Floral Petals", "Aqua Notes", "Green Dew"],
@@ -327,7 +320,6 @@ export const PRODUCTS: AirFreshenerProduct[] = [
       moq: "50 units / variant (sample ok)",
       cartonSize: "24 × 300ML master carton",
       shelfLife: "24 months (sealed)",
-      coverage: "Fine mist · up to ~250 sq ft",
       privateLabel: "Custom label MOQ on request",
       leadTime: "3–7 business days dispatch",
     },
@@ -376,7 +368,6 @@ export const PRODUCTS: AirFreshenerProduct[] = [
     format: "Trigger Mist Spray",
     propellant: "Aerosol-Free Pump",
     image: "/images/lavender.png",
-    galleryImages: ["/images/lavender.png", "/images/combo4.png"],
     notes: {
       top: ["French Lavender", "Fresh Eucalyptus", "Soft Bergamot"],
       heart: ["Herbal Blossom", "Clean Linen Accord", "Wild Chamomile"],
@@ -402,7 +393,6 @@ export const PRODUCTS: AirFreshenerProduct[] = [
       moq: "50 units / variant (sample ok)",
       cartonSize: "24 × 300ML master carton",
       shelfLife: "24 months (sealed)",
-      coverage: "Fine mist · up to ~250 sq ft",
       privateLabel: "Custom label MOQ on request",
       leadTime: "3–7 business days dispatch",
     },

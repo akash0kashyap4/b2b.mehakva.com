@@ -40,13 +40,11 @@ export function ShowcaseApp() {
     storyProgress: number;
     tunnelProgress: number;
     compositionProgress: number;
-    ambientSpray: boolean;
   }>({
     activeSection: "hero",
     storyProgress: 0,
     tunnelProgress: 0,
     compositionProgress: 0,
-    ambientSpray: false,
   });
 
   // Always start in home mode when mounting main showcase

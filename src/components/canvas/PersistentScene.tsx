@@ -17,7 +17,6 @@ interface SceneContentProps {
     storyProgress: number;
     tunnelProgress: number;
     compositionProgress: number;
-    ambientSpray: boolean;
   }>;
 }
 
@@ -148,6 +147,7 @@ function ProductHeroBottle({
   const activeSlug = useShowcaseStore((s) => s.activeSlug);
   const preloaderDone = useShowcaseStore((s) => s.preloaderDone);
   const isTransitioning = useShowcaseStore((s) => s.isTransitioning);
+  const ambientSpray = useShowcaseStore((s) => s.ambientSpray);
   const product = useMemo(() => getProductBySlug(activeSlug), [activeSlug]);
 
   const groupRef = useRef<THREE.Group>(null);
@@ -171,7 +171,6 @@ function ProductHeroBottle({
       storyProgress,
       tunnelProgress,
       compositionProgress,
-      ambientSpray,
     } = scrollStateRef.current;
 
     const isMobile = size.width < 768;
@@ -256,14 +255,12 @@ function ProductHeroBottle({
     grp.position.copy(smoothPos.current);
     grp.scale.setScalar(smoothScale.current);
     grp.rotation.copy(smoothRot.current);
-
-    void ambientSpray;
   });
 
   return (
     <group ref={groupRef}>
-      <MehakvaBottle product={product} sprayAmount={scrollStateRef.current.ambientSpray ? 0.8 : 0} />
-      <MistParticles active={scrollStateRef.current.ambientSpray} color="#ffffff" count={90} />
+      <MehakvaBottle product={product} sprayAmount={ambientSpray ? 0.8 : 0} />
+      <MistParticles active={ambientSpray} color="#ffffff" count={90} />
     </group>
   );
 }

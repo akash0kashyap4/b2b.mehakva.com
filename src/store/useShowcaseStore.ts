@@ -12,16 +12,17 @@ interface ShowcaseState {
   carouselIndex: number; // continuous offset 0..PRODUCTS.length-1
   targetCarouselIndex: number;
   isTransitioning: boolean;
-  transitionTargetSlug: string | null;
 
   // Preloader
   preloaderDone: boolean;
+
+  // Interactive mist test on Product Showcase
+  ambientSpray: boolean;
 
   // Overlays / B2B Sample List
   menuOpen: boolean;
   quoteOpen: boolean;
   sampleList: string[]; // slugs requested for sample kit / quote
-  quoteDefaultVariant: string | null;
 
   // Cursor pill
   cursorLabel: string | null;
@@ -34,6 +35,7 @@ interface ShowcaseState {
   startProductTransition: (slug: string) => void;
   finishProductTransition: () => void;
   setPreloaderDone: (done: boolean) => void;
+  setAmbientSpray: (active: boolean) => void;
   setMenuOpen: (open: boolean) => void;
   openQuote: (variantSlug?: string | null) => void;
   closeQuote: () => void;
@@ -48,14 +50,14 @@ export const useShowcaseStore = create<ShowcaseState>((set, get) => ({
   carouselIndex: 0,
   targetCarouselIndex: 0,
   isTransitioning: false,
-  transitionTargetSlug: null,
 
   preloaderDone: false,
+
+  ambientSpray: false,
 
   menuOpen: false,
   quoteOpen: false,
   sampleList: [],
-  quoteDefaultVariant: null,
 
   cursorLabel: null,
 
@@ -70,10 +72,10 @@ export const useShowcaseStore = create<ShowcaseState>((set, get) => ({
   setCarouselIndex: (idx) => set({ carouselIndex: idx }),
   setTargetCarouselIndex: (idx) => set({ targetCarouselIndex: idx }),
   startProductTransition: (slug) =>
-    set({ isTransitioning: true, transitionTargetSlug: slug, activeSlug: slug }),
-  finishProductTransition: () =>
-    set({ isTransitioning: false, transitionTargetSlug: null }),
+    set({ isTransitioning: true, activeSlug: slug }),
+  finishProductTransition: () => set({ isTransitioning: false }),
   setPreloaderDone: (done) => set({ preloaderDone: done }),
+  setAmbientSpray: (active) => set({ ambientSpray: active }),
   setMenuOpen: (open) => set({ menuOpen: open }),
   openQuote: (variantSlug) => {
     const current = get().sampleList;
@@ -84,7 +86,6 @@ export const useShowcaseStore = create<ShowcaseState>((set, get) => ({
     set({
       quoteOpen: true,
       menuOpen: false,
-      quoteDefaultVariant: variantSlug ?? null,
       sampleList: nextList,
     });
   },
