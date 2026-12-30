@@ -1,0 +1,344 @@
+[
+  {
+    "slug": "lemongrass-trail",
+    "name": "Lemongrass Trail",
+    "notes": ["citrus", "herbal", "fresh"],
+    "color": "#7A9A3A",
+    "description": "Crisp crushed lemongrass stalks balanced with bright garden citrus and airy green herbs. Crafted to refresh lobbies, spas, yoga studios, and sunlit living spaces.",
+    "image": "/products/lemongrass-trail.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 349 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 1899 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 599 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3499 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 449 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2199 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 249 },
+      { "type": "Plug In", "size": "45 ml", "price": 499 }
+    ]
+  },
+  {
+    "slug": "lavender-hush",
+    "name": "Lavender Hush",
+    "notes": ["floral", "calm", "woody"],
+    "color": "#8E6BA8",
+    "description": "Soft hillside lavender blossoms grounded with quiet pale woods. Designed to bring effortless calm to bedrooms, boutique hotels, salons, and serene washrooms.",
+    "image": "/products/lavender-hush.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 349 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 1899 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 599 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3499 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 449 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2199 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 249 },
+      { "type": "Plug In", "size": "45 ml", "price": 499 }
+    ]
+  },
+  {
+    "slug": "orchard-mandarin",
+    "name": "Orchard Mandarin",
+    "notes": ["citrus", "fruity", "sweet"],
+    "color": "#E0712B",
+    "description": "Sun-warmed mandarin zest softened with delicate orchard blossom and subtle sweetness. Uplifting for cafés, receptions, retail stores, and morning rooms.",
+    "image": "/products/orchard-mandarin.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 349 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 1899 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 599 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3499 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 449 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2199 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 249 },
+      { "type": "Plug In", "size": "45 ml", "price": 499 }
+    ]
+  },
+  {
+    "slug": "oudh-ember",
+    "name": "Oudh Ember",
+    "notes": ["woody", "spicy", "earthy"],
+    "color": "#6B3F26",
+    "description": "Smoked agarwood, warm baking spice, and rich resinous earth. A commanding signature fragrance tailored for luxury suites, executive lounges, and evening gatherings.",
+    "image": "/products/oudh-ember.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 399 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 2199 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 699 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3999 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 499 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2499 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 299 },
+      { "type": "Plug In", "size": "45 ml", "price": 549 }
+    ]
+  },
+  {
+    "slug": "sea-breeze",
+    "name": "Sea Breeze",
+    "notes": ["marine", "aquatic", "musk"],
+    "color": "#3C74B8",
+    "description": "Cool coastal air, pure mineral water accords, and clean white musk. Ideal for resorts, gyms, washrooms, car interiors, and open workspaces.",
+    "image": "/products/sea-breeze.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 349 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 1899 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 599 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3499 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 449 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2199 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 249 },
+      { "type": "Plug In", "size": "45 ml", "price": 499 }
+    ]
+  },
+  {
+    "slug": "mocha-grove",
+    "name": "Mocha Grove",
+    "notes": ["rich", "nutty", "earthy"],
+    "color": "#7A2B2B",
+    "description": "Freshly roasted coffee beans layered with toasted nuttiness, warm cinnamon bark, and deep wood notes. Made for cafés, creative studios, and boardrooms.",
+    "image": "/products/mocha-grove.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 349 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 1899 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 599 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3499 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 449 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2199 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 249 },
+      { "type": "Plug In", "size": "45 ml", "price": 499 }
+    ]
+  },
+  {
+    "slug": "rose-velvet",
+    "name": "Rose Velvet",
+    "notes": ["floral", "romantic", "spicy"],
+    "color": "#C4223A",
+    "description": "Plush crimson rose petals brushed with subtle pink pepper warmth. Brings timeless romance to boutique hotels, bridal suites, dining rooms, and spas.",
+    "image": "/products/rose-velvet.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 379 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 1999 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 649 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3699 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 479 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2299 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 269 },
+      { "type": "Plug In", "size": "45 ml", "price": 529 }
+    ]
+  },
+  {
+    "slug": "amber-mukhallat",
+    "name": "Amber Mukhallat",
+    "notes": ["richness", "elegance", "complexity"],
+    "color": "#1F6670",
+    "description": "A regal Middle Eastern-inspired blend of golden amber resin, toasted almond, oudh whispers, and soft musk. Crafted for upscale lounges and ceremonial spaces.",
+    "image": "/products/amber-mukhallat.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 399 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 2199 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 699 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3999 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 499 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2499 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 299 },
+      { "type": "Plug In", "size": "45 ml", "price": 549 }
+    ]
+  },
+  {
+    "slug": "vanilla-dusk",
+    "name": "Vanilla Dusk",
+    "notes": ["warm", "creamy", "comforting"],
+    "color": "#D9A93B",
+    "description": "Silky vanilla bean pods folded into golden cream and soft amber warmth. Turns waiting areas, retail boutiques, and homes into welcoming sanctuaries.",
+    "image": "/products/vanilla-dusk.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 349 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 1899 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 599 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3499 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 449 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2199 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 249 },
+      { "type": "Plug In", "size": "45 ml", "price": 499 }
+    ]
+  },
+  {
+    "slug": "sandal-dream",
+    "name": "Sandal Dream",
+    "notes": ["woody", "calm", "luxurious"],
+    "color": "#B9733A",
+    "description": "Creamy Mysore-style sandalwood smoothed with warm cedar and delicate powdery amber. A serene classic for meditation rooms, spas, and refined suites.",
+    "image": "/products/sandal-dream.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 379 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 1999 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 649 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3699 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 479 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2299 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 269 },
+      { "type": "Plug In", "size": "45 ml", "price": 529 }
+    ]
+  },
+  {
+    "slug": "lemon-zest-grove",
+    "name": "Lemon Zest Grove",
+    "notes": ["citrus", "fresh", "invigorating"],
+    "color": "#8DA32E",
+    "description": "Sharp pressed lemon peel, sunlit lime leaf, and bright orchard greens. Cuts stale air instantly in wellness centers, kitchens, offices, and cafés.",
+    "image": "/products/lemon-zest-grove.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 349 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 1899 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 599 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3499 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 449 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2199 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 249 },
+      { "type": "Plug In", "size": "45 ml", "price": 499 }
+    ]
+  },
+  {
+    "slug": "velvet-musk",
+    "name": "Velvet Musk",
+    "notes": ["rich", "sensual", "alluring"],
+    "color": "#A3442A",
+    "description": "Soft terracotta warmth woven with supple suede musk and deep ambered resin. Leaves an intimate, memorable trail in boutique interiors and evening lounges.",
+    "image": "/products/velvet-musk.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 379 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 1999 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 649 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3699 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 479 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2299 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 269 },
+      { "type": "Plug In", "size": "45 ml", "price": 529 }
+    ]
+  },
+  {
+    "slug": "pink-blossom",
+    "name": "Pink Blossom",
+    "notes": ["delicate", "floral", "refreshing"],
+    "color": "#E0457B",
+    "description": "Airy spring cherry blossom petals carried on a soft dewy breeze. Delicate, radiant, and calming for luxury hotels, salons, bedrooms, and gift spaces.",
+    "image": "/products/pink-blossom.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 349 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 1899 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 599 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3499 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 449 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2199 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 249 },
+      { "type": "Plug In", "size": "45 ml", "price": 499 }
+    ]
+  },
+  {
+    "slug": "melon-splash",
+    "name": "Melon Splash",
+    "notes": ["juicy", "refreshing", "lively"],
+    "color": "#3E8E4B",
+    "description": "Crisp chilled watermelon slices and sweet green melon rind. Playful, uplifting, and bright for trendy cafés, lounges, summer events, and car cabins.",
+    "image": "/products/melon-splash.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 349 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 1899 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 599 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3499 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 449 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2199 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 249 },
+      { "type": "Plug In", "size": "45 ml", "price": 499 }
+    ]
+  },
+  {
+    "slug": "dhoop-smoke",
+    "name": "Dhoop Smoke",
+    "notes": ["warmth", "serenity", "tradition"],
+    "color": "#E3A21A",
+    "description": "Golden saffron amber curled with sacred temple resin and quiet incense wood. Brings grounded warmth and heritage elegance to homes, lobbies, and dining halls.",
+    "image": "/products/dhoop-smoke.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 379 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 1999 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 649 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3699 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 479 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2299 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 269 },
+      { "type": "Plug In", "size": "45 ml", "price": 529 }
+    ]
+  },
+  {
+    "slug": "tropical-basket",
+    "name": "Tropical Basket",
+    "notes": ["freshness", "zest", "vibrance"],
+    "color": "#D7373F",
+    "description": "Bright passion fruit, crushed berry citrus, and juicy tropical pulp. Energizes lobbies, fitness studios, boutiques, and social hangout spaces.",
+    "image": "/products/tropical-basket.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 349 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 1899 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 599 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3499 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 449 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2199 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 249 },
+      { "type": "Plug In", "size": "45 ml", "price": 499 }
+    ]
+  },
+  {
+    "slug": "cinnamon-glow",
+    "name": "Cinnamon Glow",
+    "notes": ["warmth", "comfort", "spice"],
+    "color": "#A2432A",
+    "description": "Toasted Ceylon cinnamon sticks brightened with star anise and cozy spiced wood. Fills cafés, bakeries, lounges, and winter interiors with inviting warmth.",
+    "image": "/products/cinnamon-glow.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 349 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 1899 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 599 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3499 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 449 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2199 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 249 },
+      { "type": "Plug In", "size": "45 ml", "price": 499 }
+    ]
+  },
+  {
+    "slug": "jasmine-mist",
+    "name": "Jasmine Mist",
+    "notes": ["floral", "elegant", "serenity"],
+    "color": "#4E6B4A",
+    "description": "Fresh night-blooming jasmine petals floating over soft sage leaves and clean dew. Effortlessly refined for spas, wellness retreats, and boutique hotels.",
+    "image": "/products/jasmine-mist.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 349 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 1899 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 599 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3499 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 449 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2199 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 249 },
+      { "type": "Plug In", "size": "45 ml", "price": 499 }
+    ]
+  },
+  {
+    "slug": "caramel-toast",
+    "name": "Caramel Toast",
+    "notes": ["sweet", "cozy", "indulgent"],
+    "color": "#C98A2E",
+    "description": "Warm spun caramel drizzled over lightly toasted brioche and golden honeyed vanilla. Irresistible for bakeries, tea houses, cafés, and cozy living rooms.",
+    "image": "/products/caramel-toast.png",
+    "sizes": [
+      { "type": "Room Spray", "size": "200 ml", "price": 349 },
+      { "type": "Mist Humidifier Oil", "size": "1 L", "price": 1899 },
+      { "type": "Diffuser Oil", "size": "100 ml", "price": 599 },
+      { "type": "Diffuser Oil", "size": "1 L", "price": 3499 },
+      { "type": "Vaporizer Oil (RTU)", "size": "100 ml", "price": 449 },
+      { "type": "Vaporizer Oil (RTU)", "size": "1 L", "price": 2199 },
+      { "type": "Car Hanging Pods", "size": "10 ml", "price": 249 },
+      { "type": "Plug In", "size": "45 ml", "price": 499 }
+    ]
+  }
+]

@@ -1,38 +1,53 @@
-# MEHAKVA Air Care — B2B Room & Air Freshener Showcase
+# MEHAKVA — Home Fragrance Showcase
 
-Scroll-driven 3D B2B product showcase for **MEHAKVA** 300ML aerosol-free trigger spray air fresheners — built for hospitality, corporate offices, cafés, spas, car fleets, retail spaces, and bulk distributors across India.
+> **Mehak jo yaad rahe**
 
-> **Positioning:** Non-ecommerce B2B showcase (no cart, checkout, or D2C discount badges). Every primary action drives **Sample Box requests, Bulk Quotes (WhatsApp / Email), and printable B2B Line Sheets**.
+A 19-scent home fragrance showcase for **MEHAKVA** (room spray, diffuser oil, vaporizer oil, car hanging pods, plug-in diffuser), inspired by the visual system and editorial layout of `perfume-ecorce-showcase` (`DESIGN.md` Rouge Oxblood palette, `Fraunces` + `Anton` + `Manrope` typography, rotating scalloped star-seal, clean product focus, giant wordmark footer).
 
-## Tech Stack
-- **Next.js 15** (App Router, TypeScript)
-- **React Three Fiber + drei (`three.js`)** — Persistent fixed WebGL canvas with a procedural 300ML clear apothecary bottle, internal dip tube, colored liquid core, translucent pistol trigger-spray head, mist particles, and dynamic brushed-gold `CanvasTexture` MEHAKVA labels
-- **Lenis** smooth scroll
-- **Zustand** state management
-- **Tailwind CSS v4**
+## Run Locally
 
-## Signature Sections
-1. **Trigger-Mist Preloader** — Press & hold to squeeze the 3D trigger sprayer, emit mist particles, and bloom into the showcase (with instant Skip option)
-2. **Home Diagonal Carousel** — All 4 signature air fresheners on a diagonal arc over a rotating scalloped star-seal with dynamic per-scent mood blending
-3. **Product Still-Life Hero** — Diagonal editorial lockup, swaying sunlit leaf shadows, travertine plinth, botanical accents, and floating space cards
-4. **Performance Story** — Scroll-revealed words, velocity-reactive marquee, 360° bottle showcase turn, and interactive mist test
-5. **Other Variants & B2B Packs** — Full-width concave draggable perspective arc with the active scent docked in the center dashed slot
-6. **Into the Air (3D Word Tunnel)** — Pinned scroll tunnel with radiating aroma & space keywords
-7. **Composition & Commercial Spec Sheet** — Circular rotating note ring, Top / Heart / Base pyramid, and editable B2B procurement specs
-8. **Built for Spaces** — Filterable draggable arc (`HOTELS`, `OFFICES`, `CAFÉS`, `SPAS`, `CAR FLEETS`, `RETAIL`)
-9. **B2B Footer CTA & Magnetic Quote Orb** — Cursor mist canvas, WhatsApp (`+91-8287725668`), copy-email (`support@mehakva.com`), and printable **`/catalog`** Line Sheet
-
-## Single Source of Truth
-Edit all product copy, aroma notes, colors, MOQ, master carton counts, shelf life, and contact info in:
-- [`src/data/products.ts`](src/data/products.ts)
-
-## Local Development
 ```bash
-npm install
-npm run dev
+npm install && npm run dev
 ```
-Build for production:
+
+Open `http://localhost:3000`.
+
+Production build:
+
 ```bash
-npm run build
-npm start
+npm run build && npm start
 ```
+
+## Pages & Features
+
+- **Home (`/`)** — Large uncropped hero lineup (`pink-blossom-hero.jpg`), Brand Story with rotating star seal, Featured Scents grid, Mood/Notes filter shortcuts, Contact Footer (`hello@mehakva.com`, `www.mehakva.com`).
+- **Shop (`/shop`)** — All **19 scents**, filter by mood/note or search, responsive grid (1 col mobile, 2 sm, 3 lg, 4 xl). Every card uses a fixed `1:1` plain surface with `object-fit: contain` (never cropped) and subtle `scale(1.05)` hover zoom.
+- **Product Detail (`/products/[slug]`)** — Large `1:1` `object-contain` product image, scent notes, description, interactive **Size Table** (`Room Spray 200 ml`, `Mist Humidifier Oil 1 L`, `Diffuser Oil 100 ml / 1 L`, `Vaporizer Oil (RTU) 100 ml / 1 L`, `Car Hanging Pods 10 ml`, `Plug In 45 ml`), quantity picker, and working slide-over **Add to Cart** drawer (demo checkout — no live payment).
+
+## How to Replace Product Images
+
+1. Prepare your square (`1:1`, e.g., `800×800` or `1200×1200`) product photo on a plain light background.
+2. Save it with the exact slug filename in **`public/products/{scent-slug}.png`**, overwriting the placeholder:
+   - `lemongrass-trail.png`, `lavender-hush.png`, `orchard-mandarin.png`, `oudh-ember.png`, `sea-breeze.png`, `mocha-grove.png`, `rose-velvet.png`, `amber-mukhallat.png`, `vanilla-dusk.png`, `sandal-dream.png`, `lemon-zest-grove.png`, `velvet-musk.png`, `pink-blossom.png` *(already uses the real studio photo)*, `melon-splash.png`, `dhoop-smoke.png`, `tropical-basket.png`, `cinnamon-glow.png`, `jasmine-mist.png`, `caramel-toast.png`
+3. If an image file is deleted or fails to load, `<ProductImage />` automatically shows a clean styled placeholder with `MEHAKVA`, the scent name, and its hex color.
+4. To replace the wide Home hero image, overwrite `public/images/scents/pink-blossom-hero.jpg`.
+
+## How to Edit Product Data & Prices
+
+All 19 scents live in a single file: **`src/data/products.json`**.
+
+```json
+{
+  "slug": "lemongrass-trail",
+  "name": "Lemongrass Trail",
+  "notes": ["citrus", "herbal", "fresh"],
+  "color": "#7A9A3A",
+  "description": "Crisp crushed lemongrass stalks...",
+  "image": "/products/lemongrass-trail.png",
+  "sizes": [
+    { "type": "Room Spray", "size": "200 ml", "price": 349 }
+  ]
+}
+```
+
+*Note:* Current prices are placeholder INR values — update them directly in `src/data/products.json`. Adding or removing a scent automatically updates `/shop`, mood filter pills, and static `/products/[slug]` routes.

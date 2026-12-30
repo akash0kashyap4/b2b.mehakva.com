@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import { Fraunces, Manrope, Anton } from "next/font/google";
+import { SiteHeader } from "@/components/SiteHeader";
+import { SiteFooter } from "@/components/SiteFooter";
+import { CartDrawer } from "@/components/CartDrawer";
 import "./globals.css";
 
 const fraunces = Fraunces({
@@ -22,18 +25,9 @@ const anton = Anton({
 });
 
 export const metadata: Metadata = {
-  title: "MEHAKVA Air Care — B2B Room & Air Freshener Showcase",
+  title: "MEHAKVA — Mehak jo yaad rahe | Home Fragrances",
   description:
-    "Commercial B2B showcase of MEHAKVA 300ML aerosol-free trigger spray air fresheners. Built for hotels, corporate offices, cafés, spas, car fleets, and bulk distributors across India.",
-  keywords: [
-    "MEHAKVA",
-    "B2B air freshener",
-    "room freshener wholesale India",
-    "aerosol-free air freshener",
-    "hospitality room spray",
-    "corporate air care",
-    "300ml trigger spray air freshener",
-  ],
+    "Explore 19 signature MEHAKVA home fragrances across room sprays, diffuser oils, vaporizer oils, car hanging pods, and plug-in diffusers.",
 };
 
 export default function RootLayout({
@@ -46,8 +40,11 @@ export default function RootLayout({
       lang="en"
       className={`${fraunces.variable} ${manrope.variable} ${anton.variable}`}
     >
-      <body className="antialiased selection:bg-[#9e4b1c] selection:text-[#faf5f0]">
-        {children}
+      <body className="min-h-screen bg-[#eee4da] text-[#2b1416] antialiased selection:bg-[#6e1a1e] selection:text-[#f6f0e9]">
+        <SiteHeader />
+        <main className="pt-[68px] md:pt-[74px]">{children}</main>
+        <SiteFooter />
+        <CartDrawer />
       </body>
     </html>
   );

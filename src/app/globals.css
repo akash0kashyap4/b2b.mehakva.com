@@ -1,10 +1,12 @@
 @import "tailwindcss";
 
 :root {
-  --bg-paper: #efe6dc;
-  --ink: #26150e;
-  --oxblood: #4e2a18;
-  --accent: #9e4b1c;
+  /* ÉCORCE "Rouge Oxblood" palette */
+  --paper: #eee4da;
+  --paper-soft: #f6f0e9;
+  --ink: #2b1416;
+  --oxblood: #6e1a1e;
+  --accent: #b3261e;
   --gold: #c9a04e;
   --font-display: var(--font-fraunces), Georgia, serif;
   --font-condensed: var(--font-anton), Impact, sans-serif;
@@ -20,7 +22,7 @@ body {
   margin: 0;
   padding: 0;
   min-height: 100%;
-  background-color: var(--bg-paper);
+  background-color: var(--paper);
   color: var(--ink);
   font-family: var(--font-sans);
   overflow-x: hidden;
@@ -28,20 +30,6 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-html.lenis,
-html.lenis body {
-  height: auto;
-}
-
-.lenis.lenis-smooth {
-  scroll-behavior: auto !important;
-}
-
-.lenis.lenis-stopped {
-  overflow: hidden;
-}
-
-/* Editorial Font Utilities */
 .font-display {
   font-family: var(--font-display);
 }
@@ -51,28 +39,10 @@ html.lenis body {
   letter-spacing: 0.01em;
 }
 
-.font-sans-ui {
-  font-family: var(--font-sans);
-}
-
 .noise-overlay {
   pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
   mix-blend-mode: multiply;
-}
-
-/* Drifting leaf shadow overlay for Product Hero */
-@keyframes leafSway {
-  0%, 100% {
-    transform: translate3d(0, 0, 0) rotate(0deg) scale(1.03);
-  }
-  50% {
-    transform: translate3d(14px, -10px, 0) rotate(1.8deg) scale(1.05);
-  }
-}
-
-.leaf-sway {
-  animation: leafSway 11s ease-in-out infinite;
 }
 
 @keyframes slowSpin {
@@ -85,14 +55,13 @@ html.lenis body {
 }
 
 .seal-spin {
-  animation: slowSpin 42s linear infinite;
+  animation: slowSpin 48s linear infinite;
 }
 
 .seal-spin-reverse {
-  animation: slowSpin 55s linear infinite reverse;
+  animation: slowSpin 64s linear infinite reverse;
 }
 
-/* Infinite marquee */
 @keyframes marqueeX {
   0% {
     transform: translateX(0%);
@@ -105,35 +74,5 @@ html.lenis body {
 .marquee-track {
   display: flex;
   width: max-content;
-  animation: marqueeX 32s linear infinite;
-}
-
-.marquee-track-slow {
-  display: flex;
-  width: max-content;
-  animation: marqueeX 48s linear infinite;
-}
-
-/* Custom subtle scrollbars */
-.no-scrollbar::-webkit-scrollbar {
-  display: none;
-}
-.no-scrollbar {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
-}
-
-/* Print Styles for B2B Line Sheet (/catalog) */
-@media print {
-  body {
-    background: #ffffff !important;
-    color: #1a120d !important;
-  }
-  .no-print {
-    display: none !important;
-  }
-  .print-break-inside {
-    break-inside: avoid;
-    page-break-inside: avoid;
-  }
+  animation: marqueeX 36s linear infinite;
 }
