@@ -98,21 +98,21 @@ export function Header({
         )}
       </div>
 
-      {/* Center: Brand Wordmark & Emblem */}
+      {/* Center: Brand Wordmark & Emblem with subtle frosted backing for contrast on all sections */}
       <button
         onClick={onGoHome}
-        className="pointer-events-auto flex flex-col items-center cursor-pointer transition-opacity hover:opacity-80"
+        className="pointer-events-auto flex flex-col items-center rounded-2xl border border-[#26150e]/10 bg-[#faf5f0]/80 px-4 py-1.5 backdrop-blur-md shadow-sm cursor-pointer transition hover:bg-[#faf5f0]"
         aria-label="MEHAKVA Home"
       >
-        <MehakvaEmblem className="h-5 w-5 mb-0.5" color={accentColor} />
+        <MehakvaEmblem className="h-4 w-4 mb-0.5" color={accentColor} />
         <span
-          className="font-display text-[15px] md:text-[17px] font-semibold tracking-[0.26em] leading-none"
+          className="font-display text-[14px] md:text-[16px] font-semibold tracking-[0.26em] leading-none"
           style={{ color: inkColor }}
         >
           {BRAND.name}
         </span>
         <span
-          className="font-display italic text-[11px] leading-tight mt-0.5"
+          className="font-display italic text-[10px] leading-tight mt-0.5"
           style={{ color: accentColor }}
         >
           {BRAND.subline}

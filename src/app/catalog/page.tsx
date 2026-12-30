@@ -91,23 +91,22 @@ export default function CatalogPage() {
               className="print-break-inside rounded-2xl border border-[#26150e]/12 bg-white p-5 flex gap-5 shadow-sm"
             >
               <div
-                className="w-28 sm:w-32 shrink-0 rounded-xl flex items-center justify-center p-2"
-                style={{ backgroundColor: p.mood.bg }}
+                className="w-28 sm:w-32 shrink-0 self-start rounded-xl border border-[#26150e]/8 bg-white flex items-center justify-center p-1.5 aspect-square"
               >
                 <img
                   src={p.image}
                   alt={p.name}
-                  className="h-36 w-full object-contain"
+                  className="h-full w-full object-contain"
                 />
               </div>
 
               <div className="flex-1 min-w-0">
-                <div className="flex items-center justify-between gap-2">
-                  <span className="text-[9px] font-bold uppercase tracking-[0.2em] text-[#7a6052]">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span className="text-[9px] font-bold uppercase tracking-[0.16em] text-[#7a6052] whitespace-nowrap">
                     {p.sku}
                   </span>
                   <span
-                    className="rounded-full px-2 py-0.5 text-[9px] font-bold uppercase tracking-[0.14em] text-white"
+                    className="rounded-full px-2 py-0.5 text-[8.5px] font-bold uppercase tracking-[0.12em] text-white whitespace-nowrap"
                     style={{ backgroundColor: p.mood.seal }}
                   >
                     {p.family}

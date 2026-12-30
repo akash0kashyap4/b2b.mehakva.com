@@ -68,10 +68,11 @@ function CarouselBottles() {
 
     const visibleOnHome = routeMode === "home" && preloaderDone;
     const isMobile = size.width < 768;
-    const spacing = isMobile ? 2.55 : 3.55;
-    const rise = isMobile ? 0.55 : 0.92;
+    const isTablet = size.width < 1100;
+    const spacing = isMobile ? 2.15 : isTablet ? 2.65 : 3.35;
+    const rise = isMobile ? 0.35 : isTablet ? 0.58 : 0.85;
     const cam = camera as THREE.PerspectiveCamera;
-    const scaleBase = isMobile ? 0.86 : 1.05;
+    const scaleBase = isMobile ? 0.72 : isTablet ? 0.82 : 0.96;
 
     PRODUCTS.forEach((p, i) => {
       const grp = groupRefs.current[i];
@@ -88,10 +89,10 @@ function CarouselBottles() {
 
       // Diagonal arc: bottom-left -> top-right (ÉCORCE signature geometry)
       const bow = -Math.pow(d, 2) * 0.14;
-      let tx = d * spacing + pointer.x * 0.18;
-      let ty = d * rise + bow + 0.18 + Math.sin(t * 1.4 + i * 1.2) * 0.045 + pointer.y * 0.09;
-      let tz = -absD * 1.15;
-      let sc = Math.max(0.54, scaleBase * (1 - absD * 0.18));
+      let tx = d * spacing + pointer.x * 0.16;
+      let ty = d * rise + bow + 0.08 + Math.sin(t * 1.4 + i * 1.2) * 0.04 + pointer.y * 0.08;
+      let tz = -absD * 1.25;
+      let sc = Math.max(0.46, scaleBase * (1 - absD * 0.19));
       let ry = -0.22 - d * 0.24 + pointer.x * 0.16;
       let rz = -d * 0.055;
       let rx = 0.04 + pointer.y * 0.06;
@@ -202,12 +203,14 @@ function ProductHeroBottle({
         const rect = el.getBoundingClientRect();
         if (rect.width > 10 && rect.height > 10) {
           targetScreenX = rect.left + rect.width / 2;
-          targetScreenY = rect.top + rect.height / 2;
-          // Fit 3.0 world-unit tall bottle gracefully inside DOM placeholder
+          // Shift down slightly inside slot so top trigger nozzle clears the fixed header cleanly
+          const minCenterY = Math.max(255, size.height * 0.36);
+          targetScreenY = Math.max(minCenterY, rect.top + rect.height / 2 + 12);
           const vHeightAtZ =
             2 * Math.tan(THREE.MathUtils.degToRad(cam.fov / 2)) * (cam.position.z - targetZ);
           const worldPerPx = vHeightAtZ / size.height;
-          targetHeightWorld = Math.max(0.45, Math.min(1.48, (rect.height * worldPerPx) / 2.85));
+          const maxCap = activeSection === "hero" ? 0.98 : 0.84;
+          targetHeightWorld = Math.max(0.45, Math.min(maxCap, (rect.height * worldPerPx) / 3.25));
         }
       }
     }
@@ -339,11 +342,12 @@ export function PersistentScene({
 
   return (
     <div
-      className="pointer-events-none fixed inset-0 z-30"
+      className="pointer-events-none fixed inset-0 z-30 [&>div]:pointer-events-none [&_canvas]:pointer-events-none"
       aria-hidden="true"
     >
       <Canvas
         dpr={dpr}
+        style={{ pointerEvents: "none" }}
         camera={{ position: [0, 0.15, 7.2], fov: 36, near: 0.1, far: 100 }}
         gl={{
           antialias: true,

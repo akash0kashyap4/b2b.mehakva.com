@@ -322,7 +322,7 @@ export function ProductShowcase({
         </div>
 
         {/* Left Editorial Lockup */}
-        <div className="relative z-20 max-w-xl my-auto pt-4 md:pt-8">
+        <div className="relative z-20 max-w-xl lg:max-w-[440px] my-auto pt-4 md:pt-8">
           <p
             className="text-[10px] font-bold uppercase tracking-[0.26em] mb-3"
             style={{ color: product.mood.ink }}
@@ -429,7 +429,7 @@ export function ProductShowcase({
         {/* Center DOM slot for persistent 3D bottle + travertine plinth */}
         <div
           data-bottle-slot="hero"
-          className="pointer-events-none relative md:absolute md:left-1/2 md:-translate-x-1/2 md:bottom-[72px] mx-auto mt-6 md:mt-0 h-[320px] sm:h-[380px] md:h-[440px] w-[260px] sm:w-[320px] md:w-[380px] z-20"
+          className="pointer-events-none relative lg:absolute lg:left-1/2 lg:-translate-x-1/2 lg:bottom-[72px] mx-auto mt-8 lg:mt-0 h-[310px] sm:h-[360px] lg:h-[420px] w-[240px] sm:w-[300px] lg:w-[340px] z-20"
         />
 
         {/* Travertine Stone Plinth grounding the hero bottle */}
@@ -573,7 +573,7 @@ export function ProductShowcase({
          ══════════════════════════════════════════════════ */}
       <section
         ref={otherRef}
-        className="relative w-full overflow-hidden py-24 md:py-32 select-none"
+        className="relative w-full overflow-hidden pt-32 pb-24 md:pt-36 md:pb-28 select-none"
         style={{ backgroundColor: "#faf6f1" }}
       >
         {/* Header lockup matching ÉCORCE screenshot 03 */}
@@ -746,10 +746,10 @@ export function ProductShowcase({
          ══════════════════════════════════════════════════ */}
       <section
         ref={tunnelRef}
-        className="relative h-[240vh] w-full"
+        className="relative h-[165vh] w-full"
         style={{ backgroundColor: product.mood.bg }}
       >
-        <div className="sticky top-0 h-[100svh] w-full overflow-hidden flex items-center justify-center">
+        <div className="sticky top-0 h-[100svh] w-full overflow-hidden flex items-center justify-center pt-16">
           {/* Concentric tunnel rings */}
           <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
             {[22, 36, 52, 70, 92, 118].map((sz, i) => (
@@ -996,7 +996,7 @@ export function ProductShowcase({
          ══════════════════════════════════════════════════ */}
       <section
         ref={spacesRef}
-        className="relative w-full overflow-hidden py-24 md:py-32 select-none"
+        className="relative w-full overflow-hidden pt-32 pb-24 md:pt-36 md:pb-28 select-none"
         style={{ backgroundColor: product.mood.bg }}
       >
         <div className="px-5 md:px-10 flex flex-wrap items-end justify-between gap-6 mb-12">
@@ -1141,7 +1141,7 @@ export function ProductShowcase({
          ══════════════════════════════════════════════════ */}
       <footer
         ref={footerRef}
-        className="relative overflow-hidden bg-[#1e120c] text-[#faf5f0] pt-24 pb-10 px-5 md:px-10"
+        className="relative overflow-hidden bg-[#1e120c] text-[#faf5f0] pt-36 pb-10 px-5 md:px-10"
       >
         {/* Interactive cursor mist canvas */}
         <canvas

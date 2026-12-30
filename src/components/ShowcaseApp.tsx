@@ -204,16 +204,18 @@ export function ShowcaseApp() {
         />
       ) : null}
 
-      {/* Main View: Home Carousel or Scroll-Driven Product Showcase */}
-      {routeMode === "home" ? (
-        <HomeCarousel onOpenProduct={handleOpenProduct} />
-      ) : (
-        <ProductShowcase
-          product={currentProduct}
-          onSelectProduct={handleOpenProduct}
-          scrollStateRef={scrollStateRef}
-        />
-      )}
+      {/* Main View: Only mount AFTER Preloader finishes so zero button overlap */}
+      {preloaderDone ? (
+        routeMode === "home" ? (
+          <HomeCarousel onOpenProduct={handleOpenProduct} />
+        ) : (
+          <ProductShowcase
+            product={currentProduct}
+            onSelectProduct={handleOpenProduct}
+            scrollStateRef={scrollStateRef}
+          />
+        )
+      ) : null}
 
       {/* Overlays */}
       <MenuOverlay onSelectProduct={handleOpenProduct} onGoHome={handleGoHome} />

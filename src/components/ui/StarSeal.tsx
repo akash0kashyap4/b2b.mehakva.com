@@ -40,26 +40,28 @@ export function StarSeal({
   sealColor,
   goldColor = "#d9b44a",
   manifesto,
-  notesRing = "ROASTED COFFEE • VANILLA CREAM • MARINE BREEZE • FRENCH LAVENDER • ",
+  notesRing = "ROASTED COFFEE • VANILLA CREAM • MARINE BREEZE • FRENCH LAVENDER",
   className = "",
 }: StarSealProps) {
-  const outerPath = buildStarSealPath(500, 500, 470, 345, 8);
-  const innerPath = buildStarSealPath(500, 500, 448, 326, 8);
+  const outerPath = buildStarSealPath(500, 500, 468, 348, 8);
+  const innerPath = buildStarSealPath(500, 500, 444, 328, 8);
+
+  // Clean non-overlapping text lengths computed against circle circumferences:
+  // Outer ring r = 282 -> C = 1771
+  // Inner ring r = 212 -> C = 1332
+  const cleanManifesto = manifesto.replace(/•\s*$/, "").trim();
+  const cleanNotes = notesRing.replace(/•\s*$/, "").trim();
 
   return (
-    <svg
-      viewBox="0 0 1000 1000"
-      className={className}
-      aria-hidden="true"
-    >
+    <svg viewBox="0 0 1000 1000" className={className} aria-hidden="true">
       <defs>
         <path
           id="sealOuterManifesto"
-          d="M 500, 500 m -272, 0 a 272,272 0 1,1 544,0 a 272,272 0 1,1 -544,0"
+          d="M 500, 500 m -282, 0 a 282,282 0 1,1 564,0 a 282,282 0 1,1 -564,0"
         />
         <path
           id="sealInnerNotes"
-          d="M 500, 500 m -198, 0 a 198,198 0 1,1 396,0 a 198,198 0 1,1 -396,0"
+          d="M 500, 500 m -212, 0 a 212,212 0 1,1 424,0 a 212,212 0 1,1 -424,0"
         />
         <filter id="sealGrain" x="-5%" y="-5%" width="110%" height="110%">
           <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="2" result="noise" />
@@ -77,22 +79,22 @@ export function StarSeal({
         fill={sealColor}
         style={{ transition: "fill 450ms ease" }}
       />
-      {/* Subtle grain */}
-      <path d={outerPath} fill="#ffffff" filter="url(#sealGrain)" opacity="0.7" />
+      <path d={outerPath} fill="#ffffff" filter="url(#sealGrain)" opacity="0.6" />
+
       {/* Gold hairline inner border */}
       <path
         d={innerPath}
         fill="none"
         stroke={goldColor}
         strokeWidth="2.4"
-        strokeOpacity="0.65"
+        strokeOpacity="0.68"
       />
 
       {/* Precision compass dial ticks */}
       <circle
         cx="500"
         cy="500"
-        r="230"
+        r="242"
         fill="none"
         stroke={goldColor}
         strokeWidth="1.2"
@@ -102,40 +104,40 @@ export function StarSeal({
       <circle
         cx="500"
         cy="500"
-        r="212"
+        r="190"
         fill="none"
         stroke={goldColor}
         strokeWidth="1"
-        strokeOpacity="0.35"
+        strokeOpacity="0.32"
       />
 
-      {/* Rotating manifesto ring */}
+      {/* Rotating manifesto ring (single clean pass — ZERO overlap) */}
       <g className="seal-spin" style={{ transformOrigin: "500px 500px" }}>
         <text
           fill="#f6ead7"
-          fontSize="36"
+          fontSize="24"
           fontWeight="600"
-          letterSpacing="8"
+          letterSpacing="5.5"
           fontFamily="var(--font-display), Georgia, serif"
         >
-          <textPath href="#sealOuterManifesto" startOffset="0%">
-            {manifesto.repeat(2)}
+          <textPath href="#sealOuterManifesto" startOffset="0%" textLength="1700" lengthAdjust="spacing">
+            {`${cleanManifesto}  ✦  ${cleanManifesto}`}
           </textPath>
         </text>
       </g>
 
-      {/* Counter-rotating aroma notes ring */}
+      {/* Counter-rotating aroma notes ring (single clean pass — ZERO overlap) */}
       <g className="seal-spin-reverse" style={{ transformOrigin: "500px 500px" }}>
         <text
           fill={goldColor}
-          fillOpacity="0.88"
-          fontSize="17"
+          fillOpacity="0.92"
+          fontSize="14.5"
           fontWeight="700"
-          letterSpacing="5.5"
+          letterSpacing="3.8"
           fontFamily="var(--font-sans), Arial, sans-serif"
         >
-          <textPath href="#sealInnerNotes" startOffset="0%">
-            {notesRing.repeat(2)}
+          <textPath href="#sealInnerNotes" startOffset="0%" textLength="1270" lengthAdjust="spacing">
+            {`${cleanNotes}  •  ${cleanNotes}`}
           </textPath>
         </text>
       </g>

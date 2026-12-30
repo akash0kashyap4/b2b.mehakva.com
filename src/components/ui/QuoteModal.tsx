@@ -128,7 +128,8 @@ export function QuoteModal() {
             </div>
           </div>
         ) : (
-          <form onSubmit={handleSubmit} className="p-6 md:p-8 space-y-5 max-h-[80vh] overflow-y-auto">
+          <form onSubmit={handleSubmit} className="flex flex-col max-h-[calc(92vh-88px)]">
+            <div className="p-5 md:px-8 md:py-5 space-y-4 overflow-y-auto flex-1">
             {/* Variant selector */}
             <div>
               <div className="flex items-center justify-between mb-2">
@@ -283,7 +284,9 @@ export function QuoteModal() {
               />
             </label>
 
-            <div className="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-[#26150e]/10">
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-3 px-5 py-4 md:px-8 border-t border-[#26150e]/10 bg-[#faf5f0] shrink-0">
               <p className="text-[11px] text-[#6d5242]">
                 Direct desk: <span className="font-semibold">{BRAND.phone}</span>
               </p>

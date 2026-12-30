@@ -6,7 +6,7 @@ import type { AirFreshenerProduct } from "@/data/products";
 export function BotanicalProps({ kind }: { kind: AirFreshenerProduct["propKind"] }) {
   if (kind === "coffee") {
     return (
-      <div className="pointer-events-none absolute inset-x-0 -top-10 flex items-end justify-center gap-48 md:gap-72 z-20" aria-hidden="true">
+      <div className="pointer-events-none absolute inset-x-0 -top-6 flex items-end justify-center gap-48 md:gap-72 z-20" aria-hidden="true">
         {/* Left roasted beans + leaf */}
         <svg viewBox="0 0 180 120" className="w-32 md:w-44 drop-shadow-md">
           <path d="M18 65 C38 15, 98 10, 128 52 C92 78, 42 84, 18 65Z" fill="#5e321a" fillOpacity="0.92" />
@@ -31,7 +31,7 @@ export function BotanicalProps({ kind }: { kind: AirFreshenerProduct["propKind"]
 
   if (kind === "vanilla") {
     return (
-      <div className="pointer-events-none absolute inset-x-0 -top-12 flex items-end justify-center gap-44 md:gap-72 z-20" aria-hidden="true">
+      <div className="pointer-events-none absolute inset-x-0 -top-7 flex items-end justify-center gap-44 md:gap-72 z-20" aria-hidden="true">
         {/* Left vanilla orchid */}
         <svg viewBox="0 0 180 130" className="w-32 md:w-44 drop-shadow-md">
           <path d="M22 112 C62 102, 112 96, 162 110" stroke="#422813" strokeWidth="6" strokeLinecap="round" fill="none" />
@@ -56,7 +56,7 @@ export function BotanicalProps({ kind }: { kind: AirFreshenerProduct["propKind"]
 
   if (kind === "aqua") {
     return (
-      <div className="pointer-events-none absolute inset-x-0 -top-12 flex items-end justify-center gap-44 md:gap-72 z-20" aria-hidden="true">
+      <div className="pointer-events-none absolute inset-x-0 -top-7 flex items-end justify-center gap-44 md:gap-72 z-20" aria-hidden="true">
         <svg viewBox="0 0 170 130" className="w-32 md:w-44 drop-shadow-sm">
           <path d="M18 106 Q42 42 66 86 Q82 14 106 82 Q132 58 152 106 Z" fill="#63cae8" fillOpacity="0.34" stroke="#0d7490" strokeWidth="1.5" strokeOpacity="0.45" />
           <circle cx="48" cy="40" r="8" fill="#a8e8fb" fillOpacity="0.7" stroke="#ffffff" strokeWidth="1.2" />
@@ -79,7 +79,7 @@ export function BotanicalProps({ kind }: { kind: AirFreshenerProduct["propKind"]
   }
 
   return (
-    <div className="pointer-events-none absolute inset-x-0 -top-12 flex items-end justify-center gap-44 md:gap-72 z-20" aria-hidden="true">
+    <div className="pointer-events-none absolute inset-x-0 -top-7 flex items-end justify-center gap-44 md:gap-72 z-20" aria-hidden="true">
       {/* Left lavender sprigs */}
       <svg viewBox="0 0 180 130" className="w-32 md:w-44 drop-shadow-md">
         <path d="M16 112 Q84 72 152 38" stroke="#4f6148" strokeWidth="2.8" fill="none" />

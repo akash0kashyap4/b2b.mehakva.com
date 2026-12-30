@@ -111,7 +111,7 @@ export function HomeCarousel({ onOpenProduct }: HomeCarouselProps) {
 
       {/* Giant rotating star-shaped seal anchoring the bottom half */}
       <div
-        className={`pointer-events-none absolute left-1/2 bottom-[-38vw] md:bottom-[-36vw] lg:bottom-[-33vw] -translate-x-1/2 w-[150vw] max-w-[1380px] aspect-square z-10 transition-all duration-700 ${
+        className={`pointer-events-none absolute left-1/2 bottom-[-46vw] sm:bottom-[-43vw] lg:bottom-[-38vw] -translate-x-1/2 w-[142vw] max-w-[1260px] aspect-square z-10 transition-all duration-700 ${
           isTransitioning ? "opacity-0 scale-90 translate-y-24" : "opacity-100 scale-100"
         }`}
       >
@@ -188,7 +188,7 @@ export function HomeCarousel({ onOpenProduct }: HomeCarouselProps) {
         onClick={() => onOpenProduct(active.slug)}
         onMouseEnter={() => setCursorLabel("Inspect")}
         onMouseLeave={() => setCursorLabel(null)}
-        className="absolute left-1/2 top-[46%] -translate-x-1/2 -translate-y-1/2 z-40 h-[44vh] w-[42vw] max-w-[340px] cursor-pointer bg-transparent"
+        className="absolute left-1/2 top-[44%] -translate-x-1/2 -translate-y-1/2 z-20 h-[34vh] w-[28vw] max-w-[290px] cursor-pointer bg-transparent"
         aria-label={`Inspect ${active.name}`}
       />
 
