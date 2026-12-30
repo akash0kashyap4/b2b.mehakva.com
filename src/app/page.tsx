@@ -1,8 +1,32 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { ALL_NOTES, BRAND, FEATURED_SLUGS, PRODUCTS } from "@/lib/products";
+import { HeroCarousel } from "@/components/HeroCarousel";
 import { ProductCard } from "@/components/ProductCard";
 import { StarSeal } from "@/components/ui/StarSeal";
+
+const GALLERY_PHOTOS = [
+  {
+    src: "/images/gallery-01-morning-light.jpg",
+    title: "Morning light",
+    tag: "PORTRAIT",
+  },
+  {
+    src: "/images/gallery-02-after-hours.jpg",
+    title: "After hours",
+    tag: "EVENING",
+  },
+  {
+    src: "/images/gallery-03-studio-day.jpg",
+    title: "Studio day",
+    tag: "ATELIER",
+  },
+  {
+    src: "/images/gallery-04-golden-hour.jpg",
+    title: "Golden hour",
+    tag: "OUTDOOR",
+  },
+];
 
 export default function HomePage() {
   const featured = FEATURED_SLUGS.map((slug) =>
@@ -11,72 +35,17 @@ export default function HomePage() {
 
   return (
     <div className="relative overflow-hidden">
-      {/* ══════════════════════════════════════════════════
-          HERO — Text Left, Large Uncropped Product Lineup Right (>=60% focus)
-         ══════════════════════════════════════════════════ */}
-      <section className="relative border-b border-[#2b1416]/10 bg-[#f6f0e9]">
-        <div className="noise-overlay absolute inset-0" />
-        <div className="relative mx-auto grid max-w-7xl grid-cols-1 lg:grid-cols-12 items-center gap-8 px-4 py-12 md:px-8 md:py-16 lg:min-h-[calc(100svh-74px)]">
-          {/* Left editorial lockup */}
-          <div className="lg:col-span-4 z-10">
-            <p className="text-[10px] font-bold uppercase tracking-[0.26em] text-[#6e1a1e]">
-              {BRAND.category} · {PRODUCTS.length} Scents
-            </p>
-            <h1 className="mt-3 leading-[0.86]">
-              <span className="block font-condensed text-[clamp(3.8rem,8.5vw,6.8rem)] uppercase text-[#6e1a1e]">
-                {BRAND.name}
-              </span>
-              <span className="mt-1 block font-display italic text-[clamp(2rem,4vw,3.1rem)] text-[#b3261e] leading-tight">
-                {BRAND.tagline}
-              </span>
-            </h1>
+      {/* SET 1: 3-Slide Photorealistic Hero Carousel */}
+      <HeroCarousel />
 
-            <p className="mt-5 max-w-sm text-sm md:text-base leading-relaxed text-[#2b1416]/75">
-              Room sprays, diffuser oils, vaporizer oils, car hanging pods, and plug-in diffusers — bottled across nineteen memorable scents.
-            </p>
-
-            <div className="mt-7 flex flex-wrap items-center gap-3">
-              <Link
-                href="/shop"
-                className="inline-flex items-center gap-2 rounded-full bg-[#6e1a1e] px-6 py-3 text-[11px] font-bold uppercase tracking-[0.2em] text-[#f6f0e9] shadow-md transition hover:bg-[#b3261e]"
-              >
-                Shop 19 Scents
-                <ArrowRight className="h-3.5 w-3.5" />
-              </Link>
-              <Link
-                href="/#story"
-                className="rounded-full border border-[#2b1416]/25 px-5 py-3 text-[11px] font-bold uppercase tracking-[0.18em] text-[#2b1416] transition hover:border-[#6e1a1e] hover:text-[#6e1a1e]"
-              >
-                Our Story
-              </Link>
-            </div>
-          </div>
-
-          {/* Right large clean hero product image (>= 60% visual focus, object-contain) */}
-          <div className="lg:col-span-8">
-            <div className="relative aspect-[16/10] w-full overflow-hidden rounded-3xl border border-[#2b1416]/8 bg-[#faf4ee] p-2 sm:p-4 shadow-sm">
-              <img
-                src="/images/scents/pink-blossom-hero.jpg"
-                alt="MEHAKVA Pink Blossom home fragrance lineup — frosted room spray, diffuser oil dropper, car hanging pod, and plug-in diffuser"
-                className="h-full w-full object-contain"
-              />
-            </div>
-            <p className="mt-3 text-right text-[10px] font-bold uppercase tracking-[0.2em] text-[#2b1416]/50">
-              Featured Lineup: Pink Blossom · All 4 Home Fragrance Formats
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* ══════════════════════════════════════════════════
-          BRAND STORY — ÉCORCE Rotating Star Seal + Editorial Manifesto
-         ══════════════════════════════════════════════════ */}
+      {/* SET 2 + SET 3: Brand Story + Featured Pink Blossom 4:5 + 2 Lifestyle Polaroids */}
       <section
         id="story"
         className="relative overflow-hidden bg-[#eee4da] py-20 md:py-28 px-4 md:px-8"
       >
         <div className="mx-auto grid max-w-7xl grid-cols-1 lg:grid-cols-12 items-center gap-12">
-          <div className="lg:col-span-7 space-y-6 z-10">
+          {/* Left: Story copy + 2 framed lifestyle polaroids */}
+          <div className="lg:col-span-6 space-y-6">
             <p className="text-[10px] font-bold uppercase tracking-[0.26em] text-[#6e1a1e]">
               Brand Story
             </p>
@@ -89,29 +58,76 @@ export default function HomePage() {
               </span>
             </h2>
             <p className="max-w-xl text-base leading-relaxed text-[#2b1416]/80">
-              At <strong>{BRAND.name}</strong>, we believe fragrance shapes how a room feels the moment you step inside. From crisp citrus mornings and calm lavender nights to warm oudh evenings and nostalgic temple resins, each of our nineteen blends is designed to linger softly — <em>{BRAND.tagline}</em>.
+              At <strong>{BRAND.name}</strong>, we believe fragrance shapes how a room feels the moment you step inside. From crisp lemongrass mornings to warm sandalwood evenings, each of our nineteen blends lingers softly — <em>{BRAND.tagline}</em>.
             </p>
-            <div className="flex flex-wrap gap-2.5 pt-2">
-              {BRAND.formats.map((f) => (
-                <span
-                  key={f}
-                  className="rounded-full border border-[#c9a04e]/70 bg-[#f6f0e9] px-4 py-1.5 text-[10px] font-bold uppercase tracking-[0.18em] text-[#2b1416]"
-                >
-                  {f}
-                </span>
-              ))}
+
+            {/* 2 Lifestyle Polaroid Cards */}
+            <div className="grid grid-cols-2 gap-4 pt-2 max-w-md">
+              <div className="rounded-sm bg-white p-2 pb-4 shadow-md -rotate-2 transition-transform hover:rotate-0">
+                <div className="aspect-square overflow-hidden bg-[#f6f0e9]">
+                  <img
+                    src="/images/lifestyle-01-morning-spray.jpg"
+                    alt="Woman lightly spraying MEHAKVA room freshener near a sunlit window"
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+                <p className="mt-2 px-1 font-display italic text-xs text-[#2b1416]">
+                  Morning mist
+                </p>
+              </div>
+              <div className="rounded-sm bg-white p-2 pb-4 shadow-md rotate-2 translate-y-3 transition-transform hover:rotate-0">
+                <div className="aspect-square overflow-hidden bg-[#f6f0e9]">
+                  <img
+                    src="/images/lifestyle-02-evening-lamp.jpg"
+                    alt="MEHAKVA diffuser oil bottle beside a glowing lamp on a wooden side table"
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+                <p className="mt-2 px-1 font-display italic text-xs text-[#2b1416]">
+                  Evening glow
+                </p>
+              </div>
             </div>
           </div>
 
-          <div className="lg:col-span-5 flex justify-center">
-            <div className="w-[300px] sm:w-[360px] aspect-square">
-              <StarSeal
-                sealColor="#6e1a1e"
-                goldColor="#c9a04e"
-                manifesto={BRAND.sealManifesto}
-                notesRing="ROOM SPRAY • DIFFUSER OIL • VAPORIZER • CAR POD • PLUG IN"
-                className="h-full w-full"
-              />
+          {/* Right: Featured Pink Blossom 4:5 Portrait + rotating seal accent */}
+          <div className="lg:col-span-6 relative flex justify-center">
+            <div className="relative w-full max-w-[420px]">
+              <div className="pointer-events-none absolute -right-14 -top-14 hidden sm:block h-44 w-44 opacity-90 z-10">
+                <StarSeal
+                  sealColor="#6e1a1e"
+                  goldColor="#c9a04e"
+                  manifesto={BRAND.sealManifesto}
+                  notesRing="ROOM SPRAY • DIFFUSER OIL • CAR POD • PLUG IN"
+                  className="h-full w-full"
+                />
+              </div>
+
+              <Link
+                href="/products/pink-blossom"
+                className="group block overflow-hidden rounded-3xl border border-[#2b1416]/10 bg-white shadow-xl"
+              >
+                <div className="aspect-[4/5] w-full overflow-hidden">
+                  <img
+                    src="/images/featured-pink-blossom.png"
+                    alt="MEHAKVA Pink Blossom featured room spray bottle with cherry blossom petals"
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                </div>
+                <div className="flex items-center justify-between px-5 py-4 bg-white">
+                  <div>
+                    <p className="text-[9px] font-bold uppercase tracking-[0.22em] text-[#E0457B]">
+                      Featured Scent
+                    </p>
+                    <p className="font-display italic text-xl text-[#2b1416]">
+                      Pink Blossom
+                    </p>
+                  </div>
+                  <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#6e1a1e]">
+                    Explore →
+                  </span>
+                </div>
+              </Link>
             </div>
           </div>
         </div>
@@ -128,9 +144,7 @@ export default function HomePage() {
         </div>
       </div>
 
-      {/* ══════════════════════════════════════════════════
-          FEATURED SCENTS — 4-column desktop / 1-column mobile
-         ══════════════════════════════════════════════════ */}
+      {/* Featured Scents Grid (1 col mobile, 4 col desktop) */}
       <section className="mx-auto max-w-7xl px-4 py-20 md:px-8 md:py-24">
         <div className="flex flex-wrap items-end justify-between gap-4 mb-10">
           <div>
@@ -163,10 +177,52 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ══════════════════════════════════════════════════
-          BROWSE BY MOOD / NOTES
-         ══════════════════════════════════════════════════ */}
-      <section className="border-t border-[#2b1416]/12 bg-[#f6f0e9] py-16 px-4 md:px-8">
+      {/* SET 5: Editorial Campaign Gallery (4 generated 3:4 photos live!) */}
+      <section className="border-t border-[#2b1416]/12 bg-[#f6f0e9] py-20 md:py-24 px-4 md:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="flex flex-wrap items-end justify-between gap-4 mb-10">
+            <h2 className="leading-[0.9]">
+              <span className="font-condensed text-4xl sm:text-6xl uppercase text-[#6e1a1e]">
+                LIVED &amp;{" "}
+              </span>
+              <span className="font-display italic text-4xl sm:text-6xl text-[#b3261e]">
+                loved
+              </span>
+            </h2>
+            <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#2b1416]/55">
+              Campaign Journal · MEHAKVA
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            {GALLERY_PHOTOS.map((g) => (
+              <figure
+                key={g.src}
+                className="group relative overflow-hidden rounded-2xl border border-[#2b1416]/10 bg-white shadow-sm"
+              >
+                <div className="aspect-[3/4] w-full overflow-hidden">
+                  <img
+                    src={g.src}
+                    alt={`${g.title} — MEHAKVA editorial campaign`}
+                    className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                </div>
+                <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#2b1416]/80 via-[#2b1416]/30 to-transparent p-4 text-[#f6f0e9]">
+                  <p className="text-[9px] font-bold uppercase tracking-[0.22em] text-[#c9a04e]">
+                    {g.tag}
+                  </p>
+                  <p className="font-display italic text-xl leading-tight">
+                    {g.title}
+                  </p>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Browse by Mood / Notes */}
+      <section className="border-t border-[#2b1416]/12 bg-[#eee4da] py-16 px-4 md:px-8">
         <div className="mx-auto max-w-7xl text-center">
           <p className="text-[10px] font-bold uppercase tracking-[0.26em] text-[#6e1a1e]">
             Filter by Mood &amp; Notes

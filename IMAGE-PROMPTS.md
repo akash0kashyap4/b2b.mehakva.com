@@ -11,22 +11,16 @@ Reference style already approved & saved:
 ---
 
 ## Set 1 — Hero Carousel (`16:9`, `1920×1080`)
-
-| File | Prompt |
-|---|---|
-| `public/images/hero-lemongrass.png` | Green-toned muted olive studio backdrop fading to warm cream on the **empty LEFT 45%**. On the right: a frosted glass room spray (brushed silver pump) + diffuser oil bottle (dropper) on pale oak wood tabletop, fresh lemongrass stalks and 2–3 lemon slices. Cream labels with thin `#7A9A3A` border: `MEHAKVA` / *`Lemongrass Trail`*. Soft left daylight, shallow DOF. |
-| `public/images/hero-pink-blossom.png` | Soft pastel blush-pink studio backdrop fading to warm cream on the **empty RIGHT 50%**. On the left: a frosted blush glass diffuser oil bottle with silver collar and white dropper on white Carrara marble, cherry blossom branch and petals scattered gently. Cream label with thin `#E0457B` border: `MEHAKVA` / *`Pink Blossom`*. Soft diffused daylight, shallow DOF. |
-| `public/images/hero-sandal-dream.png` | Warm sandy tan studio backdrop fading to soft cream on the **empty LEFT 48%**. On the right: a frosted amber-tinted glass fragrance bottle with natural walnut wooden cap on warm beige travertine stone, raw sandalwood chips beside base. Cream label with thin `#B9733A` border: `MEHAKVA` / *`Sandal Dream`*. Warm afternoon side daylight, shallow DOF. |
+- ✅ **Done:** `public/images/hero-lemongrass.png`
+- ✅ **Done:** `public/images/hero-pink-blossom.png`
+- ✅ **Done:** `public/images/hero-sandal-dream.png`
 
 ## Set 2 — Featured Scent (`4:5`, `1200×1500`)
 - ✅ **Done:** `public/images/featured-pink-blossom.png`
 
 ## Set 3 — Lifestyle Polaroids (`1:1`, `800×800`)
-
-| File | Prompt |
-|---|---|
-| `public/images/lifestyle-01-morning-spray.jpg` | Candid editorial square photo of a woman in a calm cream linen home interior lightly spraying a frosted MEHAKVA room freshener mist near a sheer-curtained window, warm morning sunlight glowing through fine mist. Face turned away / not in close-up. Natural film grain. |
-| `public/images/lifestyle-02-evening-lamp.jpg` | Candid cozy evening room interior, a frosted MEHAKVA diffuser oil bottle with glass dropper on a warm wooden side table next to a glowing ceramic table lamp, soft shadows, calm hospitality atmosphere, no people. |
+- ✅ **Done:** `public/images/lifestyle-01-morning-spray.jpg`
+- ✅ **Done:** `public/images/lifestyle-02-evening-lamp.jpg`
 
 ## Set 4 — Full 4-Product Scent Sets (`1:1`, `1000×1000`)
 *(Overwrite directly into `public/products/{slug}.png` so `/shop` and `/products/[slug]` update automatically!)*
@@ -57,12 +51,13 @@ Reference style already approved & saved:
 | 19 | `public/products/caramel-toast.png` | Caramel Toast | `#C98A2E` | Subtle caramel drizzle accent |
 
 ## Set 5 — Campaign Gallery (`3:4`, `1000×1333`)
+- ✅ **Done:** `public/images/gallery-01-morning-light.jpg`
+- ✅ **Done:** `public/images/gallery-02-after-hours.jpg`
+- ✅ **Done:** `public/images/gallery-03-studio-day.jpg`
+- ✅ **Done:** `public/images/gallery-04-golden-hour.jpg`
 
+Remaining (2):
 | File | Prompt |
 |---|---|
-| `public/images/gallery-01-morning-light.jpg` | Soft fine-art black-and-white editorial portrait (3:4), a person holding a frosted MEHAKVA glass fragrance bottle with subtle pearl-like light reflection, calm serene mood, film grain, no text overlay. |
-| `public/images/gallery-02-after-hours.jpg` | Warm dim evening editorial photo (3:4), a person holding a frosted amber MEHAKVA bottle beside a glowing warm lamp, rich shadow play, intimate luxury home mood. |
-| `public/images/gallery-03-studio-day.jpg` | Bright clean studio editorial shot (3:4), MEHAKVA frosted glass room spray & dropper bottle on warm cream backdrop with a model's manicured hand gently framing the bottle. |
-| `public/images/gallery-04-golden-hour.jpg` | Outdoor golden-hour sunlight editorial photo (3:4), a frosted MEHAKVA bottle resting on a warm travertine stone ledge, soft green Mediterranean plants blurred behind. |
 | `public/images/gallery-05-quiet-room.jpg` | Calm sage-green-toned architectural home interior (3:4), a frosted MEHAKVA bottle neatly placed on a minimalist oak wooden shelf, soft diffused daylight, no people. |
 | `public/images/gallery-06-late-evening.jpg` | Moody deep-oxblood interior editorial shot (3:4), a person relaxing quietly beside a low table displaying a frosted MEHAKVA fragrance bottle, warm candlelight shadow falloff. |
