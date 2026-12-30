@@ -126,7 +126,7 @@ export function HomeCarousel({ onOpenProduct }: HomeCarouselProps) {
 
       {/* Left editorial caption (matching ÉCORCE top-left block) */}
       <div
-        className={`pointer-events-none absolute left-5 top-24 md:left-10 md:top-32 z-20 max-w-[260px] md:max-w-[300px] transition-opacity duration-500 ${
+        className={`pointer-events-none absolute left-4 top-20 md:left-10 md:top-28 z-20 max-w-[260px] md:max-w-[300px] rounded-2xl bg-[#faf5f0]/70 px-3.5 py-2.5 backdrop-blur-sm transition-opacity duration-500 ${
           isTransitioning ? "opacity-0" : "opacity-100"
         }`}
       >
@@ -165,7 +165,7 @@ export function HomeCarousel({ onOpenProduct }: HomeCarouselProps) {
 
       {/* Right location & B2B hint */}
       <div
-        className={`pointer-events-none hidden sm:block absolute right-5 top-24 md:right-10 md:top-32 z-20 text-right transition-opacity duration-500 ${
+        className={`pointer-events-none hidden sm:block absolute right-4 top-20 md:right-10 md:top-28 z-20 text-right rounded-2xl bg-[#faf5f0]/70 px-3.5 py-2.5 backdrop-blur-sm transition-opacity duration-500 ${
           isTransitioning ? "opacity-0" : "opacity-100"
         }`}
       >

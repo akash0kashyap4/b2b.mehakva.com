@@ -111,33 +111,33 @@ export function StarSeal({
         strokeOpacity="0.32"
       />
 
-      {/* Rotating manifesto ring (single clean pass — ZERO overlap) */}
+      {/* Rotating manifesto ring (clean single pass with natural word spacing) */}
       <g className="seal-spin" style={{ transformOrigin: "500px 500px" }}>
         <text
           fill="#f6ead7"
-          fontSize="24"
+          fontSize="21"
           fontWeight="600"
-          letterSpacing="5.5"
+          letterSpacing="3.8"
           fontFamily="var(--font-display), Georgia, serif"
         >
-          <textPath href="#sealOuterManifesto" startOffset="0%" textLength="1700" lengthAdjust="spacing">
-            {`${cleanManifesto}  ✦  ${cleanManifesto}`}
+          <textPath href="#sealOuterManifesto" startOffset="0%">
+            {`${cleanManifesto}   ✦   ${cleanManifesto}`}
           </textPath>
         </text>
       </g>
 
-      {/* Counter-rotating aroma notes ring (single clean pass — ZERO overlap) */}
+      {/* Counter-rotating aroma notes ring */}
       <g className="seal-spin-reverse" style={{ transformOrigin: "500px 500px" }}>
         <text
           fill={goldColor}
           fillOpacity="0.92"
-          fontSize="14.5"
+          fontSize="13.5"
           fontWeight="700"
-          letterSpacing="3.8"
+          letterSpacing="3"
           fontFamily="var(--font-sans), Arial, sans-serif"
         >
-          <textPath href="#sealInnerNotes" startOffset="0%" textLength="1270" lengthAdjust="spacing">
-            {`${cleanNotes}  •  ${cleanNotes}`}
+          <textPath href="#sealInnerNotes" startOffset="0%">
+            {`${cleanNotes}   •   ${cleanNotes}`}
           </textPath>
         </text>
       </g>
