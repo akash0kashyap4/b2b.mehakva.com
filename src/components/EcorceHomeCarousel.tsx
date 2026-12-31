@@ -54,8 +54,8 @@ export function EcorceHomeCarousel() {
         />
       </div>
 
-      {/* Left editorial lockup (Screenshot 01) */}
-      <div className="pointer-events-none absolute left-4 top-24 md:left-10 md:top-28 z-20 max-w-[275px] rounded-2xl bg-[#f6f0e9]/75 px-3.5 py-2.5 backdrop-blur-sm">
+      {/* Left editorial lockup (Screenshot 01) — z-30 so all 19 dashes stay clickable */}
+      <div className="pointer-events-none absolute left-4 top-24 md:left-10 md:top-28 z-30 max-w-[275px] rounded-2xl bg-[#f6f0e9]/75 px-3.5 py-2.5 backdrop-blur-sm">
         <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-[#6e1a1e]">
           B2B Collection · 19 Scents
         </p>

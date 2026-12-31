@@ -55,8 +55,8 @@ export function ProductDetailClient({ product }: ProductDetailClientProps) {
       >
         <div className="noise-overlay absolute inset-0" />
 
-        {/* Right lane floating lifestyle polaroids (ÉCORCE still-life detail) */}
-        <div className="hidden xl:flex flex-col gap-5 absolute right-12 top-32 z-10 pointer-events-none">
+        {/* Right lane floating lifestyle polaroids (ÉCORCE still-life detail, clear of center card) */}
+        <div className="hidden 2xl:flex flex-col gap-5 absolute right-6 top-32 z-20 pointer-events-none">
           <div className="w-40 rounded-sm bg-white p-2 pb-4 shadow-xl rotate-6 translate-x-4">
             <img
               src="/images/lifestyle-01-morning-spray.jpg"
