@@ -46,12 +46,12 @@ export function SiteFooter() {
             </div>
             <div>
               <Link href="/shop" className="hover:text-[#c9a04e] transition">
-                Shop All 19 Scents
+                All 19 B2B Scents
               </Link>
             </div>
             <div>
               <Link href="/#story" className="hover:text-[#c9a04e] transition">
-                Brand Story
+                Brand &amp; Formats
               </Link>
             </div>
           </div>

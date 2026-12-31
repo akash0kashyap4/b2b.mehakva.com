@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { Fraunces, Manrope, Anton } from "next/font/google";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
-import { CartDrawer } from "@/components/CartDrawer";
+import { MenuOverlay } from "@/components/MenuOverlay";
+import { QuoteModal } from "@/components/QuoteModal";
 import "./globals.css";
 
 const fraunces = Fraunces({
@@ -25,9 +26,9 @@ const anton = Anton({
 });
 
 export const metadata: Metadata = {
-  title: "MEHAKVA — Mehak jo yaad rahe | Home Fragrances",
+  title: "MEHAKVA — Mehak jo yaad rahe | B2B Home & Commercial Fragrances",
   description:
-    "Explore 19 signature MEHAKVA home fragrances across room sprays, diffuser oils, vaporizer oils, car hanging pods, and plug-in diffusers.",
+    "B2B product showcase of 19 signature MEHAKVA home fragrances across room sprays, diffuser oils, vaporizer oils, car hanging pods, and plug-in diffusers.",
 };
 
 export default function RootLayout({
@@ -42,9 +43,10 @@ export default function RootLayout({
     >
       <body className="min-h-screen bg-[#eee4da] text-[#2b1416] antialiased selection:bg-[#6e1a1e] selection:text-[#f6f0e9]">
         <SiteHeader />
-        <main className="pt-[68px] md:pt-[74px]">{children}</main>
+        <main>{children}</main>
         <SiteFooter />
-        <CartDrawer />
+        <MenuOverlay />
+        <QuoteModal />
       </body>
     </html>
   );

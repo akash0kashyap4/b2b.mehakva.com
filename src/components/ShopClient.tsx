@@ -2,13 +2,15 @@
 
 import React, { useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
-import { Search } from "lucide-react";
+import { PackageCheck, Search } from "lucide-react";
 import { ALL_NOTES, PRODUCTS } from "@/lib/products";
+import { useB2BStore } from "@/store/useB2BStore";
 import { ProductCard } from "./ProductCard";
 
 export function ShopClient() {
   const searchParams = useSearchParams();
   const initialNote = searchParams.get("note") || "all";
+  const openQuote = useB2BStore((s) => s.openQuote);
 
   const [activeNote, setActiveNote] = useState(initialNote.toLowerCase());
   const [query, setQuery] = useState("");
@@ -28,32 +30,40 @@ export function ShopClient() {
   }, [activeNote, query]);
 
   return (
-    <div className="mx-auto max-w-7xl px-4 py-12 md:px-8 md:py-16">
-      {/* Header Lockup (ÉCORCE style) */}
+    <div className="mx-auto max-w-7xl px-4 pt-28 pb-16 md:px-8 md:pt-32">
       <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between border-b border-[#2b1416]/12 pb-8">
         <div>
           <p className="text-[10px] font-bold uppercase tracking-[0.26em] text-[#6e1a1e]">
-            Home Fragrances · {PRODUCTS.length} Scents
+            B2B Fragrance Directory · {PRODUCTS.length} Scents
           </p>
           <h1 className="mt-2 leading-[0.88]">
             <span className="font-condensed text-[clamp(3.2rem,8vw,6rem)] uppercase text-[#6e1a1e]">
-              SHOP{" "}
+              ALL{" "}
             </span>
             <span className="font-display italic text-[clamp(2.8rem,7vw,5.4rem)] text-[#b3261e]">
-              collection
+              nineteen
             </span>
           </h1>
         </div>
 
-        <label className="relative block w-full md:w-72">
-          <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#2b1416]/45" />
-          <input
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search scent or note..."
-            className="w-full rounded-full border border-[#2b1416]/20 bg-[#f6f0e9] py-2.5 pl-10 pr-4 text-sm outline-none focus:border-[#6e1a1e]"
-          />
-        </label>
+        <div className="flex flex-wrap items-center gap-3">
+          <label className="relative block w-full sm:w-64">
+            <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[#2b1416]/45" />
+            <input
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Search scent or mood..."
+              className="w-full rounded-full border border-[#2b1416]/20 bg-[#f6f0e9] py-2.5 pl-10 pr-4 text-sm outline-none focus:border-[#6e1a1e]"
+            />
+          </label>
+          <button
+            onClick={() => openQuote()}
+            className="inline-flex items-center gap-2 rounded-full bg-[#6e1a1e] px-5 py-2.5 text-[10px] font-bold uppercase tracking-[0.18em] text-[#f6f0e9] hover:bg-[#b3261e] transition cursor-pointer"
+          >
+            <PackageCheck className="h-3.5 w-3.5" />
+            Request Sample Kit
+          </button>
+        </div>
       </div>
 
       {/* Mood / Note Filter Pills */}
@@ -87,7 +97,6 @@ export function ShopClient() {
         })}
       </div>
 
-      {/* Product Grid: 1 col mobile, 2 sm, 3 lg, 4 xl */}
       {filtered.length === 0 ? (
         <div className="py-20 text-center">
           <p className="font-display text-2xl text-[#2b1416]/75">

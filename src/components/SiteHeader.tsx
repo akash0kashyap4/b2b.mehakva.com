@@ -3,9 +3,9 @@
 import React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ShoppingBag } from "lucide-react";
+import { PackageCheck } from "lucide-react";
 import { BRAND } from "@/lib/products";
-import { useCartStore } from "@/store/useCartStore";
+import { useB2BStore } from "@/store/useB2BStore";
 
 export function MehakvaEmblem({
   className = "h-5 w-5",
@@ -40,77 +40,75 @@ export function MehakvaEmblem({
 
 export function SiteHeader() {
   const pathname = usePathname();
-  const openCart = useCartStore((s) => s.openCart);
-  const count = useCartStore((s) => s.items.reduce((sum, i) => sum + i.qty, 0));
+  const sampleCount = useB2BStore((s) => s.sampleList.length);
+  const openQuote = useB2BStore((s) => s.openQuote);
+  const setMenuOpen = useB2BStore((s) => s.setMenuOpen);
 
   const isHome = pathname === "/";
-  const isShop = pathname.startsWith("/shop") || pathname.startsWith("/products");
+  const isCatalog = pathname.startsWith("/shop") || pathname.startsWith("/products");
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-[#2b1416]/10 bg-[#eee4da]/85 backdrop-blur-md">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 md:px-8 md:py-3.5">
-        {/* Left: Segmented pill nav (ÉCORCE EN/FR style) */}
+    <header className="fixed inset-x-0 top-0 z-50 pointer-events-none">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 md:px-8 md:py-4">
+        {/* Left: ÉCORCE-style segmented pill */}
         <nav
           aria-label="Primary"
-          className="flex items-center rounded-full border border-[#2b1416]/20 bg-[#f6f0e9]/90 p-0.5 text-[10px] font-bold uppercase tracking-[0.16em]"
+          className="pointer-events-auto flex items-center rounded-full border border-[#2b1416]/20 bg-[#f6f0e9]/85 p-0.5 text-[10px] font-bold uppercase tracking-[0.16em] backdrop-blur-md shadow-sm"
         >
           <Link
             href="/"
             className={`rounded-full px-3 py-1.5 transition ${
-              isHome
-                ? "bg-[#6e1a1e] text-[#f6f0e9]"
-                : "text-[#2b1416] hover:text-[#b3261e]"
+              isHome ? "bg-[#6e1a1e] text-[#f6f0e9]" : "text-[#2b1416] hover:text-[#b3261e]"
             }`}
           >
-            Home
+            B2B
           </Link>
           <Link
             href="/shop"
             className={`rounded-full px-3 py-1.5 transition ${
-              isShop
-                ? "bg-[#6e1a1e] text-[#f6f0e9]"
-                : "text-[#2b1416] hover:text-[#b3261e]"
+              isCatalog ? "bg-[#6e1a1e] text-[#f6f0e9]" : "text-[#2b1416] hover:text-[#b3261e]"
             }`}
           >
-            Shop
+            19 Scents
           </Link>
         </nav>
 
-        {/* Center: Brand Wordmark & Emblem */}
+        {/* Center: MEHAKVA Emblem + Wordmark + Tagline */}
         <Link
           href="/"
-          className="flex flex-col items-center text-center transition-opacity hover:opacity-80"
+          className="pointer-events-auto flex flex-col items-center rounded-2xl border border-[#2b1416]/10 bg-[#f6f0e9]/80 px-4 py-1.5 text-center backdrop-blur-md shadow-sm transition hover:bg-[#f6f0e9]"
           aria-label="MEHAKVA Home"
         >
-          <MehakvaEmblem className="h-4 w-4 md:h-5 md:w-5" color="#6e1a1e" />
-          <span className="font-display text-sm md:text-[17px] font-semibold tracking-[0.26em] text-[#2b1416] leading-none mt-0.5">
+          <MehakvaEmblem className="h-4 w-4" color="#6e1a1e" />
+          <span className="font-display text-sm md:text-[16px] font-semibold tracking-[0.26em] text-[#2b1416] leading-none mt-0.5">
             {BRAND.name}
           </span>
-          <span className="hidden sm:inline font-display italic text-[10px] text-[#b3261e] leading-tight">
+          <span className="font-display italic text-[10px] text-[#b3261e] leading-tight">
             {BRAND.tagline}
           </span>
         </Link>
 
-        {/* Right: Story link + Oxblood Cart pill */}
-        <div className="flex items-center gap-2 md:gap-3">
-          <Link
-            href="/#story"
-            className="hidden sm:inline-flex rounded-full border border-[#2b1416]/20 px-4 py-1.5 text-[10px] font-bold uppercase tracking-[0.18em] text-[#2b1416] transition hover:border-[#6e1a1e] hover:text-[#6e1a1e]"
+        {/* Right: MENU + Oxblood Sample/Quote pill (NO Cart!) */}
+        <div className="pointer-events-auto flex items-center gap-2">
+          <button
+            onClick={() => setMenuOpen(true)}
+            className="rounded-full border border-[#2b1416]/25 bg-[#f6f0e9]/85 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.2em] text-[#2b1416] backdrop-blur-md transition hover:border-[#6e1a1e] hover:text-[#6e1a1e] cursor-pointer"
           >
-            Story
-          </Link>
+            Menu
+          </button>
 
           <button
-            onClick={openCart}
-            className="relative flex h-9 items-center gap-1.5 rounded-full bg-[#6e1a1e] px-3.5 text-[#f6f0e9] shadow-sm transition hover:bg-[#b3261e] cursor-pointer"
-            aria-label={`Open cart (${count} items)`}
+            onClick={() => openQuote()}
+            className="relative flex h-9 items-center gap-1.5 rounded-full bg-[#6e1a1e] px-3.5 text-[#f6f0e9] shadow-md transition hover:bg-[#b3261e] cursor-pointer"
+            aria-label={`Request B2B Sample Kit (${sampleCount} selected)`}
+            title="Request B2B Sample Kit / Quote"
           >
-            <ShoppingBag className="h-3.5 w-3.5" />
+            <PackageCheck className="h-3.5 w-3.5" />
             <span className="hidden md:inline text-[10px] font-bold uppercase tracking-[0.16em]">
-              Cart
+              Sample
             </span>
             <span className="flex h-4 min-w-4 items-center justify-center rounded-full bg-[#c9a04e] px-1 text-[9px] font-extrabold text-[#2b1416]">
-              {count}
+              {sampleCount}
             </span>
           </button>
         </div>
