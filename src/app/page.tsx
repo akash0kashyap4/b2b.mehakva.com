@@ -26,6 +26,16 @@ const GALLERY_PHOTOS = [
     title: "Golden hour",
     tag: "OUTDOOR",
   },
+  {
+    src: "/images/gallery-05-quiet-room.jpg",
+    title: "Quiet room",
+    tag: "INTERIOR",
+  },
+  {
+    src: "/images/gallery-06-late-evening.jpg",
+    title: "Late evening",
+    tag: "MOOD",
+  },
 ];
 
 export default function HomePage() {
@@ -194,7 +204,7 @@ export default function HomePage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {GALLERY_PHOTOS.map((g) => (
               <figure
                 key={g.src}

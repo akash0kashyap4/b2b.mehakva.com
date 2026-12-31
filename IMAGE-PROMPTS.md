@@ -30,19 +30,19 @@ Reference style already approved & saved:
 
 | # | File | Scent Name | Accent Hex | Minimal Props |
 |---|---|---|---|---|
-| 1 | `public/products/lemongrass-trail.png` | Lemongrass Trail | `#7A9A3A` | 2 fresh lemongrass stalks |
-| 2 | `public/products/lavender-hush.png` | Lavender Hush | `#8E6BA8` | Lavender sprigs |
-| 3 | `public/products/orchard-mandarin.png` | Orchard Mandarin | `#E0712B` | Mandarin slices |
-| 4 | `public/products/oudh-ember.png` | Oudh Ember | `#6B3F26` | Small agarwood chips |
-| 5 | `public/products/sea-breeze.png` | Sea Breeze | `#3C74B8` | Small pale seashells |
-| 6 | `public/products/mocha-grove.png` | Mocha Grove | `#7A2B2B` | Roasted coffee beans |
-| 7 | `public/products/rose-velvet.png` | Rose Velvet | `#C4223A` | Crimson rose petals |
-| 8 | `public/products/amber-mukhallat.png` | Amber Mukhallat | `#1F6670` | Almonds & amber resin pieces |
-| 9 | `public/products/vanilla-dusk.png` | Vanilla Dusk | `#D9A93B` | Vanilla bean pods |
-| 10 | `public/products/sandal-dream.png` | Sandal Dream | `#B9733A` | Sandalwood chips |
-| 11 | `public/products/lemon-zest-grove.png` | Lemon Zest Grove | `#8DA32E` | Fresh lemon halves |
-| 12 | `public/products/velvet-musk.png` | Velvet Musk | `#A3442A` | Draped rust suede fabric |
-| 13 | `public/products/pink-blossom.png` | Pink Blossom | `#E0457B` | ✅ Done (real studio photo) |
+| 1 | `public/products/lemongrass-trail.png` | Lemongrass Trail | `#7A9A3A` | ✅ Done |
+| 2 | `public/products/lavender-hush.png` | Lavender Hush | `#8E6BA8` | ✅ Done |
+| 3 | `public/products/orchard-mandarin.png` | Orchard Mandarin | `#E0712B` | ✅ Done |
+| 4 | `public/products/oudh-ember.png` | Oudh Ember | `#6B3F26` | ✅ Done |
+| 5 | `public/products/sea-breeze.png` | Sea Breeze | `#3C74B8` | ✅ Done |
+| 6 | `public/products/mocha-grove.png` | Mocha Grove | `#7A2B2B` | ✅ Done |
+| 7 | `public/products/rose-velvet.png` | Rose Velvet | `#C4223A` | ✅ Done |
+| 8 | `public/products/amber-mukhallat.png` | Amber Mukhallat | `#1F6670` | ✅ Done |
+| 9 | `public/products/vanilla-dusk.png` | Vanilla Dusk | `#D9A93B` | ✅ Done |
+| 10 | `public/products/sandal-dream.png` | Sandal Dream | `#B9733A` | ✅ Done |
+| 11 | `public/products/lemon-zest-grove.png` | Lemon Zest Grove | `#8DA32E` | ✅ Done |
+| 12 | `public/products/velvet-musk.png` | Velvet Musk | `#A3442A` | Soft draped rust suede fabric |
+| 13 | `public/products/pink-blossom.png` | Pink Blossom | `#E0457B` | ✅ Done |
 | 14 | `public/products/melon-splash.png` | Melon Splash | `#3E8E4B` | Watermelon slices |
 | 15 | `public/products/dhoop-smoke.png` | Dhoop Smoke | `#E3A21A` | Incense sticks, faint smoke wisp |
 | 16 | `public/products/tropical-basket.png` | Tropical Basket | `#D7373F` | Passion fruit slices |
@@ -51,13 +51,4 @@ Reference style already approved & saved:
 | 19 | `public/products/caramel-toast.png` | Caramel Toast | `#C98A2E` | Subtle caramel drizzle accent |
 
 ## Set 5 — Campaign Gallery (`3:4`, `1000×1333`)
-- ✅ **Done:** `public/images/gallery-01-morning-light.jpg`
-- ✅ **Done:** `public/images/gallery-02-after-hours.jpg`
-- ✅ **Done:** `public/images/gallery-03-studio-day.jpg`
-- ✅ **Done:** `public/images/gallery-04-golden-hour.jpg`
-
-Remaining (2):
-| File | Prompt |
-|---|---|
-| `public/images/gallery-05-quiet-room.jpg` | Calm sage-green-toned architectural home interior (3:4), a frosted MEHAKVA bottle neatly placed on a minimalist oak wooden shelf, soft diffused daylight, no people. |
-| `public/images/gallery-06-late-evening.jpg` | Moody deep-oxblood interior editorial shot (3:4), a person relaxing quietly beside a low table displaying a frosted MEHAKVA fragrance bottle, warm candlelight shadow falloff. |
+- ✅ **All 6 Done:** `gallery-01-morning-light.jpg` through `gallery-06-late-evening.jpg`
