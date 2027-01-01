@@ -41,14 +41,14 @@ Reference style already approved & saved:
 | 9 | `public/products/vanilla-dusk.png` | Vanilla Dusk | `#D9A93B` | ✅ Done |
 | 10 | `public/products/sandal-dream.png` | Sandal Dream | `#B9733A` | ✅ Done |
 | 11 | `public/products/lemon-zest-grove.png` | Lemon Zest Grove | `#8DA32E` | ✅ Done |
-| 12 | `public/products/velvet-musk.png` | Velvet Musk | `#A3442A` | Soft draped rust suede fabric |
+| 12 | `public/products/velvet-musk.png` | Velvet Musk | `#A3442A` | ✅ Done |
 | 13 | `public/products/pink-blossom.png` | Pink Blossom | `#E0457B` | ✅ Done |
-| 14 | `public/products/melon-splash.png` | Melon Splash | `#3E8E4B` | Watermelon slices |
-| 15 | `public/products/dhoop-smoke.png` | Dhoop Smoke | `#E3A21A` | Incense sticks, faint smoke wisp |
-| 16 | `public/products/tropical-basket.png` | Tropical Basket | `#D7373F` | Passion fruit slices |
-| 17 | `public/products/cinnamon-glow.png` | Cinnamon Glow | `#A2432A` | Cinnamon sticks & star anise |
-| 18 | `public/products/jasmine-mist.png` | Jasmine Mist | `#4E6B4A` | Fresh white jasmine flowers |
-| 19 | `public/products/caramel-toast.png` | Caramel Toast | `#C98A2E` | Subtle caramel drizzle accent |
+| 14 | `public/products/melon-splash.png` | Melon Splash | `#3E8E4B` | ✅ Done |
+| 15 | `public/products/dhoop-smoke.png` | Dhoop Smoke | `#E3A21A` | ✅ Done |
+| 16 | `public/products/tropical-basket.png` | Tropical Basket | `#D7373F` | ✅ Done |
+| 17 | `public/products/cinnamon-glow.png` | Cinnamon Glow | `#A2432A` | ✅ Done |
+| 18 | `public/products/jasmine-mist.png` | Jasmine Mist | `#4E6B4A` | ✅ Done |
+| 19 | `public/products/caramel-toast.png` | Caramel Toast | `#C98A2E` | ✅ Done |
 
 ## Set 5 — Campaign Gallery (`3:4`, `1000×1333`)
 - ✅ **All 6 Done:** `gallery-01-morning-light.jpg` through `gallery-06-late-evening.jpg`
